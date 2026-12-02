@@ -168,20 +168,3 @@ Para tener los últimos cambios en nuestro ordenador:
 
 4. Esperamos a que Git termine de descargar e integrar los cambios.
 
-Así tendremos actualizada la copia del proyecto que tenemos en nuestro ordenador.
-
-> **💡 A tener en cuenta:** `git pull` descarga los cambios de GitHub a nuestro ordenador. No sube modificaciones ni cambia el repositorio de GitHub.
-
----
-
-## ✅ ¡Ya estaría!
-
-Con estos pasos tendremos descargado y listo para ejecutar el proyecto `E001_Libreria`.
-
-**Repositorio de GitHub:**
-
-🔗 [E001_Libreria](https://github.com/jura127/E001_Libreria)
-
----
-
-*Fin de la guía.*
